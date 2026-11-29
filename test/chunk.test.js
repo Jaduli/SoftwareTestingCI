@@ -2,10 +2,7 @@ import { expect } from "chai"
 import chunk from "../src/chunk.js";
 
 describe("chunkTests", () => {
-// TODO: slice.js mock/stub? Chunk kutsuu slice.js.
-// Slicessä bugi?
-
-    it("should split the array into two", () => { // Bug found
+    it("should split the array into two", () => {
         expect(chunk([2, 4, 8, 16], 2)).to.deep.equal([[2, 4], [8, 16]])
     })
 
@@ -22,7 +19,7 @@ describe("chunkTests", () => {
     })
 
     it("should return arrays with size 1, when size is not given", () => {
-        expect(chunk([2, 4, 8])).to.deep.equal([2], [4], [8])
+        expect(chunk([2, 4, 8])).to.deep.equal([[2], [4], [8]])
     })
 
     it("should return an empty array when given an empty array", () => {
