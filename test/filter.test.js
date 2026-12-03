@@ -1,5 +1,5 @@
 import { expect } from "chai"
-import { filter } from "mathjs"
+import filter from "../src/filter.js"
 import { productList } from "./helpers/mockData.js"
 import { potatoProduct } from "./helpers/mockData.js"
 import { appleProduct } from "./helpers/mockData.js"
